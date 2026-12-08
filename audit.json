@@ -1,0 +1,127 @@
+{
+  "pages": 20,
+  "internal_references": 378,
+  "runtime_errors": [],
+  "mobile": [
+    {
+      "path": "/",
+      "lcp": 1072,
+      "cls": 0,
+      "interaction": 40
+    },
+    {
+      "path": "/ar/",
+      "lcp": 872,
+      "cls": 0.00012574711753715763,
+      "interaction": 64
+    },
+    {
+      "path": "/envoi-bagages-casablanca-dakar/",
+      "lcp": 556,
+      "cls": 0,
+      "interaction": 24
+    },
+    {
+      "path": "/ar/casablanca-dakar/",
+      "lcp": 520,
+      "cls": 0,
+      "interaction": 24
+    },
+    {
+      "path": "/envoi-bagages-casablanca-nouakchott/",
+      "lcp": 512,
+      "cls": 0,
+      "interaction": 24
+    },
+    {
+      "path": "/ar/casablanca-nouakchott/",
+      "lcp": 500,
+      "cls": 0,
+      "interaction": 24
+    },
+    {
+      "path": "/tarif-colis-maroc-senegal/",
+      "lcp": 520,
+      "cls": 0,
+      "interaction": 24
+    },
+    {
+      "path": "/ar/tarif-maroc-senegal/",
+      "lcp": 508,
+      "cls": 0,
+      "interaction": 16
+    },
+    {
+      "path": "/prix-bagages-maroc-mauritanie/",
+      "lcp": 512,
+      "cls": 0,
+      "interaction": 24
+    },
+    {
+      "path": "/ar/tarif-maroc-mauritanie/",
+      "lcp": 488,
+      "cls": 0,
+      "interaction": 24
+    },
+    {
+      "path": "/agence-bagages-had-soualem/",
+      "lcp": 520,
+      "cls": 0,
+      "interaction": 24
+    },
+    {
+      "path": "/ar/agence-had-soualem/",
+      "lcp": 492,
+      "cls": 0,
+      "interaction": 24
+    },
+    {
+      "path": "/calculateur-tarifs/",
+      "lcp": 628,
+      "cls": 0.01310767203491985,
+      "interaction": 32
+    },
+    {
+      "path": "/ar/calcul-tarifs/",
+      "lcp": 528,
+      "cls": 0.009252770111295792,
+      "interaction": 32
+    },
+    {
+      "path": "/prochains-departs/",
+      "lcp": 536,
+      "cls": 0,
+      "interaction": 24
+    },
+    {
+      "path": "/ar/prochains-departs/",
+      "lcp": 496,
+      "cls": 0,
+      "interaction": 24
+    },
+    {
+      "path": "/guide-emballage/",
+      "lcp": 524,
+      "cls": 0,
+      "interaction": 24
+    },
+    {
+      "path": "/ar/guide-emballage/",
+      "lcp": 472,
+      "cls": 0,
+      "interaction": 24
+    },
+    {
+      "path": "/conditions-transport/",
+      "lcp": 528,
+      "cls": 0,
+      "interaction": 24
+    },
+    {
+      "path": "/ar/conditions-transport/",
+      "lcp": 496,
+      "cls": 0,
+      "interaction": 24
+    }
+  ]
+}

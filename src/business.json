@@ -1,0 +1,37 @@
+{
+  "name": "GMS — Garden Messagerie",
+  "phone": "+212650542999",
+  "email": "contact@gardenexpresse.com",
+  "locality": {
+    "fr": "Had Soualem",
+    "ar": "حد السوالم"
+  },
+  "routes": {
+    "dakar": {
+      "rate": 15,
+      "city": {
+        "fr": "Dakar",
+        "ar": "داكار"
+      },
+      "country": {
+        "fr": "Sénégal",
+        "ar": "السنغال"
+      }
+    },
+    "nouakchott": {
+      "rate": 10,
+      "city": {
+        "fr": "Nouakchott",
+        "ar": "نواكشوط"
+      },
+      "country": {
+        "fr": "Mauritanie",
+        "ar": "موريتانيا"
+      }
+    }
+  },
+  "departures": [],
+  "streetAddress": null,
+  "postalCode": null,
+  "googleBusinessProfile": null
+}
